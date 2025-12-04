@@ -87,8 +87,6 @@ public class Ghost extends Entity{
         y += dy;
     }
     public void moveDefault(){
-
-        changeDirect:
         if(pacmanGame.isWallCollision(x+dx, y+dy)){
             chooseDirection();
         }
